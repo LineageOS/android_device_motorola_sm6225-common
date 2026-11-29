@@ -233,6 +233,7 @@ PRODUCT_PACKAGES += \
     LineageSdkOverlayCommon \
     NcmTetheringOverlay \
     SettingsProviderResCommon \
+    SettingsResCommon \
     SystemUIResCommon \
     TelephonyResCommon \
     TelephonyResProduct \
