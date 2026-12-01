@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b1ad4e34_4a798f36",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 11409
+      },
+      "writtenOn": "2026-12-01T19:04:22Z",
+      "side": 1,
+      "message": "Presumably all sm6225-common devices are affected by the problem with firmware `MPSS.HA.1.1`.",
+      "revId": "8c35e7f76c25bba0ce071670dc06250354c2a716",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
