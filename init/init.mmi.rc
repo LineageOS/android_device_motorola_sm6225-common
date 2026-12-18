@@ -362,7 +362,7 @@ service egis_ident /vendor/bin/hw/egis_ident
 service gf_ident /vendor/bin/hw/goodix_ident
     class late_start
     user system
-    group system
+    group system uhid
     oneshot
     disabled
 
